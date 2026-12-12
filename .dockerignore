@@ -1,0 +1,8 @@
+.git
+.gitignore
+.vscode
+target
+*.jks
+*.p12
+*.pem
+*.sso
